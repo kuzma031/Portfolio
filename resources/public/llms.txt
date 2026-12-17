@@ -1,0 +1,22 @@
+# Kuzma Studio
+
+> Kuzma Studio is an independent full-stack software studio led by Đorđe Kuzmanović (Djordje Kuzmanovic), with 10+ years of experience helping global founders and startups rescue AI-built applications, stabilize existing codebases, and launch production web and mobile products.
+
+## Core Services
+- AI-Built App Rescue & Deployment (Lovable, Bolt, Claude Code, Cursor, Replit)
+- Existing Product Improvement & Codebase Takeover
+- Web & Mobile Product Development (Next.js, React Native, Supabase, Python/FastAPI, PostgreSQL, AWS)
+
+## Key Pages
+- [Homepage](https://kuzma-studio.dev/): Studio overview, services, selected work, testimonials, FAQ, and contact.
+- [Scilara Case Study](https://kuzma-studio.dev/case-study/scilara): Rescued an unmaintainable Lovable build for a six-role SAT/ACT platform; consolidated 300+ Supabase tables to ~40 and 300+ Edge Functions to 50+.
+- [VOICED Case Study](https://kuzma-studio.dev/case-study/voiced): Took over and stabilized a cross-platform Next.js and React Native social app with Stripe and RevenueCat billing; shipped to App Store and Google Play.
+- [VoicedMarket Case Study](https://kuzma-studio.dev/case-study/voicedmarket): Completed and stabilized a Next.js, FastAPI, Firebase, and PostgreSQL deals marketplace (voicedmarket.com).
+- [GridZone Case Study](https://kuzma-studio.dev/case-study/gridzone): Built a Web3 social and NFT platform from scratch on React, Node.js, MongoDB, and AWS EC2/Nginx.
+
+## Contact & Profiles
+- Email: djordje.kuzmastudio@gmail.com
+- Book a call: https://calendly.com/djordje-kuzmastudio
+- LinkedIn: https://www.linkedin.com/in/djordje-kuzmanovic-447383144/
+- GitHub: https://github.com/kuzma031
+- Upwork: https://www.upwork.com/freelancers/~0195625e67b211557b

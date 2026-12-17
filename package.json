@@ -1,40 +1,26 @@
 {
-  "name": "portfolio-nextjs",
-  "private": true,
-  "description": "Portfolio website built with Next.js",
+  "name": "old-website",
   "version": "0.1.0",
-  "author": "Đorđe Kuzmanović",
+  "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
-    "type-check": "tsc --noEmit",
-    "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,md}\""
+    "lint": "eslint"
   },
   "dependencies": {
-    "next": "^14.0.0",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "react-ionicons": "^4.2.0",
-    "react-scroll": "^1.8.9",
-    "react-swipeable": "^7.0.1",
-    "sass": "^1.69.0"
+    "next": "16.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@types/node": "^20.0.0",
-    "@types/react": "^18.2.0",
-    "@types/react-dom": "^18.2.0",
-    "eslint": "^8.0.0",
-    "eslint-config-next": "^14.0.0",
-    "prettier": "^3.0.0",
-    "typescript": "^5.0.0"
-  },
-  "keywords": [
-    "nextjs",
-    "portfolio",
-    "react",
-    "typescript"
-  ],
-  "license": "0BSD"
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.2",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
 }
