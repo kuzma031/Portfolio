@@ -104,9 +104,9 @@ export const CASE_STUDY_CONTENT = {
       alt: "Scilara SAT and ACT preparation platform",
     },
     seo: {
-      title: "Scilara: Lovable Rescue & Supabase Production Launch",
+      title: "Scilara — AI EdTech App Rescue & Supabase Optimization",
       description:
-        "Consolidated 300+ Supabase tables to ~40 and 300+ Edge Functions to 50+ to bring a Lovable-built six-role SAT/ACT platform into production.",
+        "How I rescued a Lovable-built SAT/ACT EdTech platform by consolidating 300+ Supabase tables to ~40 and 300+ Edge Functions to 50+ for production launch.",
       h1: "Scilara: Lovable-to-production SAT/ACT platform rescue",
       ogImage: "/images/scilara.png",
     },
@@ -204,9 +204,9 @@ export const CASE_STUDY_CONTENT = {
       alt: "VOICED cross-platform social application",
     },
     seo: {
-      title: "VOICED: Cross-Platform Social App Takeover (Next.js & React Native)",
+      title: "VOICED — Web & Mobile Application Development",
       description:
-        "Stabilized an inherited Next.js and React Native social app, completed auth and Stripe/RevenueCat billing, and shipped to App Store and Google Play.",
+        "Stabilized an inherited Next.js and React Native social platform, completed auth and Stripe/RevenueCat billing, and shipped to App Store and Google Play.",
       h1: "VOICED: Cross-platform social app takeover and launch",
       ogImage: "/images/screenshots/voiced/og.png",
     },
@@ -299,9 +299,9 @@ export const CASE_STUDY_CONTENT = {
       alt: "VoicedMarket deals and offers marketplace",
     },
     seo: {
-      title: "VoicedMarket: Marketplace Stabilization (Next.js & FastAPI)",
+      title: "VoicedMarket — Marketplace Stabilization & Full-Stack Takeover",
       description:
-        "Stabilized VoicedMarket (voicedmarket.com), a personalized deals marketplace built with Next.js, Python/FastAPI, Firebase, PostgreSQL, and Stripe.",
+        "Completed and stabilized VoicedMarket (voicedmarket.com), a personalized deals marketplace built with Next.js, FastAPI, Firebase, PostgreSQL, and Stripe.",
       h1: "VoicedMarket: Marketplace stabilization for production users",
       ogImage: "/images/screenshots/voicedmarket/og.png",
     },
@@ -393,9 +393,9 @@ export const CASE_STUDY_CONTENT = {
       alt: "GridZone Web3 social and NFT platform",
     },
     seo: {
-      title: "GridZone: Web3 Social & NFT Platform Built From Scratch on AWS",
+      title: "GridZone — Full-Stack Web3 Product Development",
       description:
-        "Built GridZone from scratch on React, Node.js, Express, MongoDB, and AWS EC2/Nginx, including a multi-skin frontend and post-launch maintenance.",
+        "Built GridZone from scratch on React, Node.js, Express, MongoDB, and AWS EC2/Nginx, including a multi-skin Web3 social frontend and post-launch maintenance.",
       h1: "GridZone: Web3 social and NFT platform built from scratch",
       ogImage: "/images/grid.png",
     },

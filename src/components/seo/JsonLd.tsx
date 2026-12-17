@@ -23,7 +23,6 @@ function JsonLdScript({ data }: { data: Record<string, unknown> }) {
   );
 }
 
-const organizationRef = { "@id": `${SITE_URL}/#organization` };
 const personRef = { "@id": `${SITE_URL}/#person` };
 
 export function HomeJsonLd() {
@@ -37,19 +36,7 @@ export function HomeJsonLd() {
         url: SITE_URL,
         description: DEFAULT_DESCRIPTION,
         inLanguage: "en",
-        publisher: organizationRef,
-      },
-      {
-        "@type": "Organization",
-        "@id": `${SITE_URL}/#organization`,
-        name: SITE_NAME,
-        url: SITE_URL,
-        logo: `${SITE_URL}/images/icon.png`,
-        image: `${SITE_URL}${DEFAULT_OG_IMAGE.url}`,
-        email: `mailto:${CONTACT_EMAIL}`,
-        founder: personRef,
-        sameAs: [...SAME_AS_URLS],
-        description: DEFAULT_DESCRIPTION,
+        publisher: personRef,
       },
       {
         "@type": "Person",
@@ -57,10 +44,15 @@ export function HomeJsonLd() {
         name: FOUNDER_NAME,
         alternateName: FOUNDER_ALTERNATE_NAME,
         jobTitle: FOUNDER_ROLE,
+        description: DEFAULT_DESCRIPTION,
         url: SITE_URL,
         image: `${SITE_URL}/images/avatar.jpg`,
         email: `mailto:${CONTACT_EMAIL}`,
-        worksFor: organizationRef,
+        brand: {
+          "@type": "Brand",
+          name: SITE_NAME,
+          url: SITE_URL,
+        },
         sameAs: [...SAME_AS_URLS],
         knowsAbout: [
           "AI-built application rescue",
@@ -136,12 +128,6 @@ export function CaseStudyJsonLd({
           "@id": `${SITE_URL}/#person`,
           name: FOUNDER_NAME,
           alternateName: FOUNDER_ALTERNATE_NAME,
-          url: SITE_URL,
-        },
-        publisher: {
-          "@type": "Organization",
-          "@id": `${SITE_URL}/#organization`,
-          name: SITE_NAME,
           url: SITE_URL,
         },
         ...(study.websiteUrl ? { sameAs: [study.websiteUrl] } : {}),

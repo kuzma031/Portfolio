@@ -170,10 +170,7 @@ export function CaseStudyTestimonialSection({
           <span className="font-title text-title-md text-light-on-surface">
             {testimonial.attribution}
           </span>
-          <span className="font-mono text-mono-sm text-light-primary hidden lg:inline">
-            Verified Review
-          </span>
-          <span className="font-label text-label-sm text-light-on-surface-variant lg:hidden">
+          <span className="font-label text-label-sm text-light-on-surface-variant lg:font-mono lg:text-mono-sm lg:text-light-primary">
             Verified Review
           </span>
         </footer>

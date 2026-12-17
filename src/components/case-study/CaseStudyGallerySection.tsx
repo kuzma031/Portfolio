@@ -77,8 +77,7 @@ export function CaseStudyGallerySection({ items }: CaseStudyGallerySectionProps)
             PRODUCT GALLERY
           </span>
           <h2 className="font-headline text-headline-lg-mobile lg:font-display lg:text-display-md text-light-on-surface">
-            <span className="lg:hidden">Key workflows &amp; screens</span>
-            <span className="hidden lg:inline">Key workflows and interfaces.</span>
+            Key workflows and interfaces.
           </h2>
         </div>
         <div className="flex flex-col gap-gutter-lg lg:grid lg:grid-cols-2 lg:gap-gutter-xl">

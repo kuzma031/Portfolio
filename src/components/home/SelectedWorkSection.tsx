@@ -74,36 +74,8 @@ export function SelectedWorkSection() {
               titleClass="font-headline text-headline-lg-mobile lg:font-display lg:text-display-md"
               role="Role: Full-Stack Developer · AI App Rescue & Production Launch"
               tech={["Supabase", "Next.js", "AI"]}
-              body={
-                <>
-                  <span className="lg:hidden">
-                    An educational platform helping students prepare for SAT and ACT
-                    exams. Rescued an application initially built with
-                    Lovable—restructured its backend and database, resolved
-                    underlying issues, and moved the platform into production.
-                  </span>
-                  <span className="hidden lg:inline">
-                    An educational platform helping students prepare for SAT and ACT
-                    exams. Brought in to rescue an application initially built with
-                    Lovable that wasn&apos;t ready for production—restructured its
-                    backend and database, resolved underlying issues, and moved the
-                    platform into production.
-                  </span>
-                </>
-              }
-              outcome={
-                <>
-                  <span className="lg:hidden">
-                    Database reduced from 300+ to ~40 tables and Edge Functions from
-                    300+ to 50+, supporting six user roles.
-                  </span>
-                  <span className="hidden lg:inline">
-                    Production database reduced from 300+ tables to ~40 tables and
-                    Edge Functions reduced from 300+ to 50+, supporting six user
-                    roles.
-                  </span>
-                </>
-              }
+              body="An educational platform helping students prepare for SAT and ACT exams. Brought in to rescue an application initially built with Lovable that wasn't ready for production—restructured its backend and database, resolved underlying issues, and moved the platform into production."
+              outcome="Production database reduced from 300+ tables to ~40 tables and Edge Functions reduced from 300+ to 50+, supporting six user roles."
             />
           </article>
 
@@ -118,35 +90,8 @@ export function SelectedWorkSection() {
               titleClass="font-headline text-headline-lg-mobile lg:font-display lg:text-display-md"
               role="Role: Full-Stack Developer"
               tech={["Next.js", "React Native", "Python", "FastAPI"]}
-              body={
-                <>
-                  <span className="lg:hidden">
-                    A social media platform designed to connect people while
-                    preventing bots from signing up. Took over the codebase after a
-                    previous team&apos;s delivery, fixed the issues, completed the
-                    application, and moved it into production.
-                  </span>
-                  <span className="hidden lg:inline">
-                    A social media platform designed to connect people while
-                    preventing bots from signing up. Brought in after the previous
-                    team delivered an application that wasn&apos;t working
-                    properly—took over the codebase, fixed the issues, completed the
-                    application, and moved it into production.
-                  </span>
-                </>
-              }
-              outcome={
-                <>
-                  <span className="lg:hidden">
-                    Turned an unreliable existing implementation into a working
-                    production platform.
-                  </span>
-                  <span className="hidden lg:inline">
-                    Turned an unreliable existing implementation into a working
-                    production platform through full-stack takeover.
-                  </span>
-                </>
-              }
+              body="A social media platform designed to connect people while preventing bots from signing up. Brought in after the previous team delivered an application that wasn't working properly—took over the codebase, fixed the issues, completed the application, and moved it into production."
+              outcome="Turned an unreliable existing implementation into a working production platform through full-stack takeover."
             />
           </article>
 

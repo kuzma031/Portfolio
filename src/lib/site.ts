@@ -1,19 +1,22 @@
-export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://kuzma-studio.dev";
+export const SITE_URL = "https://kuzma-studio.dev";
 export const SITE_NAME = "Kuzma Studio";
 export const FOUNDER_NAME = "Đorđe Kuzmanović";
 export const FOUNDER_ALTERNATE_NAME = "Djordje Kuzmanovic";
-export const FOUNDER_ROLE = "Founder & Independent Full-Stack Developer";
+export const FOUNDER_ROLE = "Independent Full-Stack Developer";
+
+export const IS_PREVIEW_DEPLOYMENT =
+  process.env.VERCEL_ENV === "preview" ||
+  process.env.NEXT_PUBLIC_VERCEL_ENV === "preview";
 
 export const DEFAULT_TITLE =
-  "Kuzma Studio — AI-Built App Rescue & Full-Stack Development";
+  "Kuzma Studio — AI App Rescue & Full-Stack Development";
 export const DEFAULT_DESCRIPTION =
-  "Kuzma Studio, led by Đorđe Kuzmanović, helps global founders and startups rescue AI-built prototypes (Lovable, Bolt, Cursor, Replit), stabilize existing codebases, and launch production web and mobile apps.";
+  "I help startups and agencies fix, finish and launch AI-built applications. From Lovable, Bolt, Cursor and Claude projects to production-ready web and mobile products.";
 export const DEFAULT_OG_IMAGE = {
   url: "/images/og.jpeg",
   width: 1200,
   height: 630,
-  alt: "Kuzma Studio — AI-Built App Rescue & Full-Stack Development by Đorđe Kuzmanović",
+  alt: "Kuzma Studio — AI App Rescue & Full-Stack Development by Đorđe Kuzmanović",
 } as const;
 
 export const CONTACT_EMAIL = "djordje.kuzmastudio@gmail.com";

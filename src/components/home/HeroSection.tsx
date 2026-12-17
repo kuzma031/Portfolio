@@ -50,16 +50,10 @@ export function HeroSection() {
         <div className="lg:col-span-5 border-t border-b border-light-outline-variant py-gutter-md lg:py-0 lg:divide-y lg:divide-light-outline-variant flex flex-col gap-gutter-xs lg:gap-0">
           <div className="flex items-center justify-between lg:py-gutter-md">
             <span className="font-mono text-mono-sm text-light-on-surface-variant">
-              <span className="lg:hidden">TRACK RECORD</span>
-              <span className="hidden lg:inline">
-                EXPERIENCE &amp; TRACK RECORD
-              </span>
+              <span className="hidden lg:inline">EXPERIENCE &amp; </span>TRACK RECORD
             </span>
-            <span className="font-mono text-mono-sm text-light-primary lg:text-light-primary">
-              <span className="lg:hidden font-label text-label-sm">
-                Direct Partner
-              </span>
-              <span className="hidden lg:inline font-mono">Direct Partner</span>
+            <span className="font-label text-label-sm lg:font-mono lg:text-mono-sm text-light-primary">
+              Direct Partner
             </span>
           </div>
           <p className="font-body text-body-md text-light-on-surface-variant lg:hidden">

@@ -10,6 +10,7 @@ import {
   DEFAULT_OG_IMAGE,
   DEFAULT_TITLE,
   FOUNDER_NAME,
+  IS_PREVIEW_DEPLOYMENT,
   SITE_NAME,
   SITE_URL,
 } from "@/lib/site";
@@ -44,20 +45,26 @@ export const metadata: Metadata = {
   authors: [{ name: FOUNDER_NAME, url: SITE_URL }],
   creator: FOUNDER_NAME,
   publisher: SITE_NAME,
-  alternates: {
-    canonical: "/",
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-      "max-video-preview": -1,
-    },
-  },
+  robots: IS_PREVIEW_DEPLOYMENT
+    ? {
+        index: false,
+        follow: false,
+        googleBot: {
+          index: false,
+          follow: false,
+        },
+      }
+    : {
+        index: true,
+        follow: true,
+        googleBot: {
+          index: true,
+          follow: true,
+          "max-image-preview": "large",
+          "max-snippet": -1,
+          "max-video-preview": -1,
+        },
+      },
   openGraph: {
     type: "website",
     locale: "en_US",

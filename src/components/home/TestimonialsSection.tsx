@@ -143,14 +143,14 @@ export function TestimonialsSection() {
           </p>
         </div>
 
-        <blockquote className="hidden lg:grid lg:grid-cols-12 lg:gap-gutter-xl lg:items-start lg:py-gutter-lg lg:border-b lg:border-light-outline-variant">
-          <div className="col-span-7">
+        <blockquote className="py-gutter-lg border-b border-light-outline-variant flex flex-col gap-gutter-md lg:grid lg:grid-cols-12 lg:gap-gutter-xl lg:items-start">
+          <div className="lg:col-span-7">
             <p className={featuredQuoteClass}>{featuredQuote}</p>
           </div>
-          <div className="col-span-5 flex flex-col gap-gutter-md">
+          <div className="lg:col-span-5 flex flex-col gap-gutter-md">
             <ReviewScreenshot image={scilaraReviewImage} />
             <footer className="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
-              <span className="font-label text-label-lg text-light-on-surface">
+              <span className="font-label text-label-sm lg:text-label-lg text-light-on-surface-variant lg:text-light-on-surface">
                 Scilara · SAT/ACT education platform
               </span>
               <Link
@@ -164,22 +164,6 @@ export function TestimonialsSection() {
         </blockquote>
 
         <div className="divide-y divide-light-outline-variant lg:grid lg:grid-cols-2 lg:gap-x-gutter-xl lg:gap-y-gutter-xl lg:pt-gutter-md lg:divide-y-0">
-          <blockquote className="py-gutter-lg lg:hidden flex flex-col gap-gutter-md">
-            <p className={featuredQuoteClass}>{featuredQuote}</p>
-            <ReviewScreenshot image={scilaraReviewImage} />
-            <footer className="flex items-center justify-between gap-gutter-sm">
-              <span className="font-label text-label-sm text-light-on-surface-variant">
-                Scilara · SAT/ACT education platform
-              </span>
-              <Link
-                href={caseStudyHref("scilara")}
-                className="font-label text-label-sm text-light-primary hover:underline"
-              >
-                Case study →
-              </Link>
-            </footer>
-          </blockquote>
-
           {reviews.map((review) => (
             <blockquote
               key={review.id}

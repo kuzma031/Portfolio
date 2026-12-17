@@ -76,10 +76,7 @@ export function ServicesSection() {
               HOW I HELP
             </span>
             <h2 className="font-display text-display-md-mobile lg:text-display-md text-light-on-surface text-balance">
-              <span className="lg:hidden">Services built around product outcomes.</span>
-              <span className="hidden lg:inline">
-                Focused engineering services built around product outcomes.
-              </span>
+              Focused engineering services built around product outcomes.
             </h2>
           </div>
           <div className="hidden lg:block lg:col-span-5">

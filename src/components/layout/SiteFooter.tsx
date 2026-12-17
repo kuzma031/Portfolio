@@ -14,10 +14,11 @@ export function SiteFooter({ variant = "home" }: SiteFooterProps) {
         className={`${pageContainer} flex flex-col gap-gutter-sm lg:flex-row lg:items-center lg:justify-between`}
       >
         <span className="font-label text-label-sm lg:font-body lg:text-body-md text-light-on-surface-variant order-2 lg:order-1">
-          <span className="lg:hidden">© 2026 Kuzma Studio · Đorđe Kuzmanović</span>
+          © 2026 Kuzma Studio · Led by Đorđe Kuzmanović
           <span className="hidden lg:inline">
-            © 2026 Kuzma Studio · Led by Đorđe Kuzmanović, Independent Full-Stack Developer.
+            , Independent Full-Stack Developer
           </span>
+          .
         </span>
         <div className="flex flex-wrap items-center gap-gutter-lg order-1 lg:order-2">
           <Link
