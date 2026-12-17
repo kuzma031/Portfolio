@@ -76,7 +76,7 @@ function CaseStudyMainFallback() {
           <div className="h-24 max-w-3xl rounded bg-light-on-surface/10" />
         </div>
       </section>
-      <section className="py-section-sm">
+      <section className="px-page-margin lg:px-0 py-section-sm">
         <div className={`${pageContainer} flex flex-col gap-gutter-md`}>
           <div className="h-6 w-40 rounded bg-light-on-surface/10" />
           <div className="h-32 rounded bg-light-on-surface/10" />

@@ -34,7 +34,7 @@ export function SiteHeader({ variant = "home" }: SiteHeaderProps) {
   return (
     <header className="sticky top-0 z-40 bg-light-surface/95 backdrop-blur-sm border-b border-light-outline-variant">
       <div
-        className={`${pageContainer} py-3 lg:py-4 flex items-center justify-between gap-gutter-sm lg:gap-gutter-xl`}
+        className={`${pageContainer} px-page-margin py-3 lg:py-4 flex items-center justify-between gap-gutter-sm lg:gap-gutter-xl`}
       >
         <Link
           href="/"
@@ -74,7 +74,7 @@ export function SiteHeader({ variant = "home" }: SiteHeaderProps) {
             href="/#book-call"
             className="inline-flex items-center justify-center h-9 lg:h-auto px-3 lg:px-gutter-lg lg:py-2.5 bg-light-primary text-light-on-primary rounded hover:bg-light-primary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change"
           >
-            <span className="font-label text-label-sm lg:text-label-lg">
+            <span className="font-label text-label-sm lg:text-label-lg text-center leading-tight">
               Book a call
             </span>
           </Link>

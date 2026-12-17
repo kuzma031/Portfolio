@@ -200,7 +200,7 @@ function EnquiryForm({
           <div className="relative flex items-center">
             <MaterialSymbol
               name="mail"
-              className="text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none hidden lg:block"
+              className="text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none"
             />
             <input
               type="email"
@@ -209,7 +209,7 @@ function EnquiryForm({
               autoComplete="email"
               placeholder="you@company.com"
               inputMode="email"
-              className="w-full px-3 lg:pl-10 lg:pr-gutter-md py-2.5 bg-light-surface border border-light-outline-variant rounded text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary"
+              className="w-full pl-10 pr-3 lg:pr-gutter-md py-2.5 bg-light-surface border border-light-outline-variant rounded text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary"
             />
           </div>
         </label>

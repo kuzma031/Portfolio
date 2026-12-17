@@ -17,7 +17,7 @@ export function CaseStudyHero({ study }: CaseStudyHeroProps) {
   return (
     <section className="bg-light-surface px-page-margin lg:px-0 py-section-sm lg:py-section-md">
       <div className={`${pageContainer} flex flex-col gap-gutter-lg lg:gap-gutter-xl`}>
-        <div className="flex flex-col gap-gutter-sm lg:gap-gutter-md max-w-4xl">
+        <div className="flex flex-col gap-gutter-lg lg:gap-gutter-md max-w-4xl">
           <Link
             href="/#work"
             className="inline-flex items-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary w-fit"
@@ -27,28 +27,30 @@ export function CaseStudyHero({ study }: CaseStudyHeroProps) {
               Back to selected case studies
             </span>
           </Link>
-          <span className="font-mono text-mono-sm text-light-on-surface-variant">
-            CASE STUDY · {label}
-          </span>
-          <h1 className="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
-            {seo.h1}
-          </h1>
-          <p className="font-title text-title-md lg:text-title-lg text-light-on-surface text-pretty max-w-3xl">
-            {headline}
-          </p>
-          <p className="font-body text-body-md lg:text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
-            {description}
-          </p>
-          {websiteUrl && websiteLabel ? (
-            <a
-              href={websiteUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-mono text-mono-sm text-light-primary hover:underline w-fit"
-            >
-              {websiteLabel} ↗
-            </a>
-          ) : null}
+          <div className="flex flex-col gap-gutter-sm lg:gap-gutter-md">
+            <span className="font-mono text-mono-sm text-light-on-surface-variant">
+              CASE STUDY · {label}
+            </span>
+            <h1 className="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+              {seo.h1}
+            </h1>
+            <p className="font-title text-title-md lg:text-title-lg text-light-on-surface text-pretty max-w-3xl">
+              {headline}
+            </p>
+            <p className="font-body text-body-md lg:text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+              {description}
+            </p>
+            {websiteUrl && websiteLabel ? (
+              <a
+                href={websiteUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-mono text-mono-sm text-light-primary hover:underline w-fit"
+              >
+                {websiteLabel} ↗
+              </a>
+            ) : null}
+          </div>
         </div>
 
         {heroImage ? (

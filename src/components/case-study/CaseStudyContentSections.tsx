@@ -117,21 +117,21 @@ export function CaseStudySolutionResultsSection({
 
 function ResultsList({ results }: { results: CaseStudy["results"] }) {
   return (
-    <div className="flex flex-col divide-y divide-dark-outline-variant border-t border-dark-outline-variant">
+    <ul className="flex flex-col divide-y divide-dark-outline-variant border-t border-dark-outline-variant">
       {results.map((result) => (
-        <div
+        <li
           key={result.headline}
           className="flex flex-col gap-gutter-xs py-gutter-md"
         >
-          <span className="font-title text-title-md lg:text-title-lg text-dark-on-surface tabular-nums">
+          <h3 className="font-title text-title-md lg:text-title-lg text-dark-on-surface tabular-nums">
             {result.headline}
-          </span>
-          <span className="font-body text-body-md text-dark-on-surface-variant">
+          </h3>
+          <p className="font-body text-body-md text-dark-on-surface-variant">
             {result.description}
-          </span>
-        </div>
+          </p>
+        </li>
       ))}
-    </div>
+    </ul>
   );
 }
 

@@ -7,21 +7,21 @@ export function HeroSection() {
   return (
     <section className="bg-light-surface-container-low px-page-margin lg:px-0 pt-section-sm pb-section-sm lg:pt-section-lg lg:pb-section-md border-b border-light-outline-variant">
       <div
-        className={`${pageContainer} flex flex-col gap-gutter-lg lg:grid lg:grid-cols-12 lg:gap-gutter-xl lg:items-end`}
+        className={`${pageContainer} flex flex-col gap-gutter-lg lg:grid lg:grid-cols-12 lg:gap-gutter-xl lg:items-start`}
       >
         <div className="lg:col-span-7 flex flex-col gap-gutter-md lg:gap-gutter-lg lg:pr-gutter-lg">
           <span className="font-mono text-mono-sm text-light-on-surface-variant lg:tracking-wide">
-            KUZMA STUDIO · INDEPENDENT FULL-STACK DEVELOPMENT · 10+ YEARS
+            KUZMA STUDIO · INDEPENDENT FULL-STACK DEVELOPMENT
           </span>
           <h1 className="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
             I fix, finish and launch AI-built applications.
           </h1>
           <p className="font-body text-body-md lg:text-body-lg text-light-on-surface-variant text-pretty lg:max-w-xl">
             Built a prototype with Lovable, Bolt, Claude Code, Cursor, or Replit
-            that isn&apos;t ready to ship? Kuzma Studio helps global founders and
-            startups turn unfinished or unreliable apps into production-ready
-            products—covering authentication, database architecture, payments,
-            and cloud deployment.
+            that isn&apos;t ready to ship? Kuzma Studio helps global founders
+            and startups turn unfinished or unreliable apps into
+            production-ready products—covering authentication, database
+            architecture, payments, and cloud deployment.
           </p>
           <div className="flex flex-col gap-gutter-sm lg:flex-row lg:flex-wrap lg:items-center lg:gap-gutter-xl lg:pt-gutter-sm">
             <Link
@@ -29,13 +29,17 @@ export function HeroSection() {
               className="w-full lg:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 bg-light-primary text-light-on-primary rounded hover:bg-light-primary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change"
             >
               <MaterialSymbol name="calendar_today" className="text-[18px]" />
-              <span className="font-label text-label-lg">Discuss your project</span>
+              <span className="font-label text-label-lg">
+                Discuss your project
+              </span>
             </Link>
             <Link
               href="#work"
               className="w-full lg:w-auto inline-flex items-center justify-center lg:justify-start gap-gutter-sm py-3 lg:py-2 text-light-on-surface border-b border-light-outline-variant hover:border-light-primary hover:text-light-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change"
             >
-              <span className="font-label text-label-lg">View selected work</span>
+              <span className="font-label text-label-lg">
+                View selected work
+              </span>
               <MaterialSymbol name="arrow_downward" className="text-[18px]" />
             </Link>
             <Link
@@ -50,7 +54,8 @@ export function HeroSection() {
         <div className="lg:col-span-5 border-t border-b border-light-outline-variant py-gutter-md lg:py-0 lg:divide-y lg:divide-light-outline-variant flex flex-col gap-gutter-xs lg:gap-0">
           <div className="flex items-center justify-between lg:py-gutter-md">
             <span className="font-mono text-mono-sm text-light-on-surface-variant">
-              <span className="hidden lg:inline">EXPERIENCE &amp; </span>TRACK RECORD
+              <span className="hidden lg:inline">EXPERIENCE &amp; </span>TRACK
+              RECORD
             </span>
             <span className="font-label text-label-sm lg:font-mono lg:text-mono-sm text-light-primary">
               Direct Partner

@@ -204,7 +204,7 @@ export const CASE_STUDY_CONTENT = {
       alt: "VOICED cross-platform social application",
     },
     seo: {
-      title: "VOICED — Web & Mobile Application Development",
+      title: "VOICED — React Native & Next.js App Takeover",
       description:
         "Stabilized an inherited Next.js and React Native social platform, completed auth and Stripe/RevenueCat billing, and shipped to App Store and Google Play.",
       h1: "VOICED: Cross-platform social app takeover and launch",
