@@ -157,7 +157,7 @@ export function TestimonialsSection() {
                 href={caseStudyHref("scilara")}
                 className="font-label text-label-sm text-light-primary hover:underline"
               >
-                Read case study →
+                Read Scilara case study →
               </Link>
             </footer>
           </div>
@@ -183,7 +183,7 @@ export function TestimonialsSection() {
                       href={caseStudyHref("gridzone")}
                       className="font-label text-label-sm text-light-primary hover:underline"
                     >
-                      Read case study →
+                      Read GridZone case study →
                     </Link>
                   ) : null}
                 </footer>

@@ -56,12 +56,7 @@ export function HeroSection() {
               Direct Partner
             </span>
           </div>
-          <p className="font-body text-body-md text-light-on-surface-variant lg:hidden">
-            10+ years of independent full-stack engineering—rescuing stalled
-            AI-built and legacy apps and taking direct ownership through
-            production launch.
-          </p>
-          <div className="hidden lg:flex lg:flex-col lg:gap-gutter-xs lg:py-gutter-md">
+          <div className="flex flex-col gap-gutter-xs py-gutter-sm lg:py-gutter-md">
             <span className="font-title text-title-md text-light-on-surface">
               10+ years in full-stack engineering
             </span>
@@ -70,7 +65,7 @@ export function HeroSection() {
               ship reliable software.
             </span>
           </div>
-          <div className="hidden lg:flex lg:flex-col lg:gap-gutter-xs lg:py-gutter-md">
+          <div className="flex flex-col gap-gutter-xs py-gutter-sm lg:py-gutter-md">
             <span className="font-title text-title-md text-light-on-surface">
               Prototype-to-production launches
             </span>
@@ -79,7 +74,7 @@ export function HeroSection() {
               live products.
             </span>
           </div>
-          <div className="hidden lg:flex lg:flex-col lg:gap-gutter-xs lg:py-gutter-md">
+          <div className="flex flex-col gap-gutter-xs py-gutter-sm lg:py-gutter-md">
             <span className="font-title text-title-md text-light-on-surface">
               Single-point technical ownership
             </span>

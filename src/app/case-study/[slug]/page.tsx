@@ -65,7 +65,6 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 function CaseStudyMainFallback() {
   return (
     <main
-      id="top"
       className="flex-1 animate-pulse"
       aria-busy="true"
       aria-label="Loading case study"

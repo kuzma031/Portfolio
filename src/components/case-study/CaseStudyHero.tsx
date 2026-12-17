@@ -9,8 +9,7 @@ type CaseStudyHeroProps = {
 };
 
 export function CaseStudyHero({ study }: CaseStudyHeroProps) {
-  const { title, label, headline, description, heroImage, websiteUrl, seo } =
-    study;
+  const { label, headline, description, heroImage, websiteUrl, seo } = study;
   const websiteLabel = websiteUrl
     ? new URL(websiteUrl).host.replace(/^www\./, "")
     : null;
@@ -19,20 +18,6 @@ export function CaseStudyHero({ study }: CaseStudyHeroProps) {
     <section className="bg-light-surface px-page-margin lg:px-0 py-section-sm lg:py-section-md">
       <div className={`${pageContainer} flex flex-col gap-gutter-lg lg:gap-gutter-xl`}>
         <div className="flex flex-col gap-gutter-sm lg:gap-gutter-md max-w-4xl">
-          <nav
-            aria-label="Breadcrumb"
-            className="flex flex-wrap items-center gap-2 font-mono text-mono-sm text-light-on-surface-variant"
-          >
-            <Link href="/" className="hover:text-light-primary">
-              Kuzma Studio
-            </Link>
-            <span aria-hidden>/</span>
-            <Link href="/#work" className="hover:text-light-primary">
-              Selected Work
-            </Link>
-            <span aria-hidden>/</span>
-            <span className="text-light-on-surface">{title}</span>
-          </nav>
           <Link
             href="/#work"
             className="inline-flex items-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary w-fit"

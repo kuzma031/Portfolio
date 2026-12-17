@@ -92,24 +92,24 @@ export function SiteHeader({ variant = "home" }: SiteHeaderProps) {
         </div>
       </div>
 
-      <nav
-        id="mobile-nav-drawer"
-        aria-label="Mobile navigation"
-        className={`lg:hidden border-t border-light-outline-variant bg-light-surface-container-low px-page-margin py-gutter-md flex-col gap-gutter-sm ${
-          menuOpen ? "flex" : "hidden"
-        }`}
-      >
-        {navItems.map((item) => (
-          <Link
-            key={item.id}
-            href={item.href}
-            className={navLinkClass(item.id)}
-            onClick={() => setMenuOpen(false)}
-          >
-            {item.label}
-          </Link>
-        ))}
-      </nav>
+      {menuOpen ? (
+        <nav
+          id="mobile-nav-drawer"
+          aria-label="Mobile navigation"
+          className="lg:hidden border-t border-light-outline-variant bg-light-surface-container-low px-page-margin py-gutter-md flex flex-col gap-gutter-sm"
+        >
+          {navItems.map((item) => (
+            <Link
+              key={item.id}
+              href={item.href}
+              className={navLinkClass(item.id)}
+              onClick={() => setMenuOpen(false)}
+            >
+              {item.label}
+            </Link>
+          ))}
+        </nav>
+      ) : null}
     </header>
   );
 }
