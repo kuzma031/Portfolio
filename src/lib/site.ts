@@ -21,7 +21,7 @@ export const DEFAULT_OG_IMAGE = {
 
 export const CONTACT_EMAIL = "djordje.kuzmastudio@gmail.com";
 export const CALENDLY_URL = "https://calendly.com/djordje-kuzmastudio";
-export const GOOGLE_ANALYTICS_MEASUREMENT_ID = "G-R59YDCPLJ4";
+export const GOOGLE_TAG_MANAGER_ID = "GTM-PK2T8DRH";
 
 export const SOCIAL_LINKS = {
   linkedin: "https://www.linkedin.com/in/djordje-kuzmanovic-447383144/",

@@ -4,12 +4,13 @@ import {
   IBM_Plex_Mono,
   Source_Serif_4,
 } from "next/font/google";
-import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
+import { GoogleTagManager } from "@next/third-parties/google";
 import {
   DEFAULT_DESCRIPTION,
   DEFAULT_OG_IMAGE,
   DEFAULT_TITLE,
   FOUNDER_NAME,
+  GOOGLE_TAG_MANAGER_ID,
   IS_PREVIEW_DEPLOYMENT,
   SITE_NAME,
   SITE_URL,
@@ -105,8 +106,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           rel="stylesheet"
         />
       </head>
+      <GoogleTagManager gtmId={GOOGLE_TAG_MANAGER_ID} />
       <body className="min-h-full flex flex-col">
-        <GoogleAnalytics />
         {children}
       </body>
     </html>

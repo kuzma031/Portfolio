@@ -1,18 +1,13 @@
 "use client";
 
 import type { FormEvent } from "react";
+import { sendGTMEvent } from "@next/third-parties/google";
 import Link from "next/link";
 import { useState } from "react";
 import { MaterialSymbol } from "@/components/ui/MaterialSymbol";
 import { getFormspreeEndpoint } from "@/lib/formspree";
 import { pageContainer } from "@/lib/layout";
 import { CALENDLY_URL, CONTACT_EMAIL, SOCIAL_LINKS } from "@/lib/site";
-
-declare global {
-  interface Window {
-    gtag?: (...args: unknown[]) => void;
-  }
-}
 
 export function ContactSection() {
   const [formStatus, setFormStatus] = useState(
@@ -50,7 +45,8 @@ export function ContactSection() {
       const result = (await response.json()) as { ok?: boolean };
 
       if (response.ok && result.ok) {
-        window.gtag?.("event", "form_submit", {
+        sendGTMEvent({
+          event: "form_submit",
           form_name: "project_enquiry",
           project_type: String(formData.get("projectType") ?? ""),
         });
