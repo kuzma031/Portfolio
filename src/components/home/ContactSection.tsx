@@ -1,11 +1,11 @@
 "use client";
 
 import type { FormEvent } from "react";
-import { sendGTMEvent } from "@next/third-parties/google";
 import Link from "next/link";
 import { useState } from "react";
 import { MaterialSymbol } from "@/components/ui/MaterialSymbol";
 import { getFormspreeEndpoint } from "@/lib/formspree";
+import { trackProjectEnquiry } from "@/lib/google-tag";
 import { pageContainer } from "@/lib/layout";
 import { CALENDLY_URL, CONTACT_EMAIL, SOCIAL_LINKS } from "@/lib/site";
 
@@ -45,11 +45,7 @@ export function ContactSection() {
       const result = (await response.json()) as { ok?: boolean };
 
       if (response.ok && result.ok) {
-        sendGTMEvent({
-          event: "form_submit",
-          form_name: "project_enquiry",
-          project_type: String(formData.get("projectType") ?? ""),
-        });
+        trackProjectEnquiry(String(formData.get("projectType") ?? ""));
         setFormStatus(
           "Enquiry sent. Đorđe will respond within 1 business day.",
         );
